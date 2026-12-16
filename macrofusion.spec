@@ -9,7 +9,7 @@ Source0:	http://sourceforge.net/projects/macrofusion/files/%{name}-%{version}/%{
 BuildArch:	noarch
 Requires:	python
 Requires:	python-imaging
-Requires:	Image-ExifTool
+Requires:	perl-Image-ExifTool
 Requires:	hugin
 Requires:	enfuse
 
